@@ -1,4 +1,4 @@
-# PixelMind (starter)
+# PixelMind
 
 AI screenshot reconstruction + comparison. Next.js 16, React 19, React Konva, Gemini API (`@google/genai`), Sharp, Pixelmatch, IndexedDB.
 
